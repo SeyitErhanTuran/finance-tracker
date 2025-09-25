@@ -140,3 +140,57 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
 .env
+
+
+# Logs
+logs
+*.log
+...
+
+# yarn v3
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Vite files
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+.vite/
+.env
+
+
+# --- buradan sonrası Flutter / Dart için ekleme ---
+# Flutter / Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# iOS
+ios/Flutter/.last_build_id
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Runner.xcodeproj/project.xcworkspace/
+ios/Runner.xcodeproj/xcuserdata/
+*.xcuserstate
+
+# Android
+android/.gradle/
+android/app/build/
+android/local.properties
+*.iml
+.gradle/
+build/
+
+# VS Code / IntelliJ
+.vscode/
+.idea/
+
+# Genel
+.DS_Store
+
